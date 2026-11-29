@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**Sayanton2026/Sayanton2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sayanton Mishra 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science & Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm focused on building a strong foundation in software engineering while exploring Artificial Intelligence and Machine Learning.
+
+## 🚀 Currently Learning
+- Python
+- NumPy, Pandas and Matplotlib
+- Java Programming
+- Data Structures and Algorithms
+- Machine Learning Fundamentals
+
+## 🎯 My Goals
+- Build real-world software applications.
+- Develop backend and full-stack development skills.
+- Strengthen algorithmic thinking.
+- Explore practical AI/ML applications.
+
+## 🛠️ Technologies
+- Languages: C, Python, Java
+- Tools: Git, GitHub
+- Libraries: NumPy, Pandas, Matplotlib
+
+
