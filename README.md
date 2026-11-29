@@ -1,4 +1,4 @@
-![Sayanton Mishra Banner](banner.png)
+
 # Hi, I'm Sayanton Mishra 👋
 
 🎓 B.Tech Computer Science & Engineering Student
