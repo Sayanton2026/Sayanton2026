@@ -1,4 +1,4 @@
-![Sayanton Mishra - Software Engineering and AI/ML](banner.png)
+
 # Hi, I'm Sayanton Mishra 👋
 
 🎓 B.Tech Computer Science & Engineering Student
